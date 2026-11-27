@@ -153,7 +153,7 @@
 % Other tweaks %
 %%%%%%%%%%%%%%%%
 
-\RequirePackage[left=1.5cm,top=2cm,right=1.5cm,bottom=1cm,nofoot]{geometry}
+\RequirePackage[left=1.25cm,top=1.75cm,right=1.25cm,bottom=1cm,nofoot]{geometry}
 \RequirePackage[hidelinks]{hyperref}
 \hypersetup{
     colorlinks=false,
